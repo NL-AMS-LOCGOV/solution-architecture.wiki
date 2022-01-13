@@ -1,1 +1,1 @@
-t.b.d.
+Beschrijft architectonisch significante oplossingen om de overeengekomen niet-functionele eisen (NFR's) te bereiken. Elke wijziging wordt toegewezen aan de overeenkomstige NFR-categorie, die is gebaseerd op het ISO/IEC 25010-2011-productkwaliteitsmodel. Voorbeelden van te documenteren zaken zijn caching-architectuur, load balancing en hoe de oplossing zorgt voor de gekozen redundantiebenadering.
