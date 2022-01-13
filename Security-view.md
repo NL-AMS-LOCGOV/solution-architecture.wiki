@@ -1,1 +1,1 @@
-t.b.d.
+Hoe elk gebruikerstype wordt geverifieerd. Autorisatiemechanismen voor verschillende delen van de site. Gegevensbeveiliging - als codering vereist is, welk type wordt gebruikt en hoe gevoelige informatie wordt behandeld. Netwerkcontroles en topologie ter ondersteuning van de beveiliging. Bijvoorbeeld  firewalls. HTTPS-beheer en beheer van SSL-certificaten. Beperking van DoS-aanvallen. 
