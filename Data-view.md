@@ -9,3 +9,5 @@
 | Informatieobjecttype | Zaak | ZaakStatus | 
 | Medewerker | ZaakEigenschap | ZaakToekennenGegevens | 
 | Notitie | ZaakInformatieObjectKoppeling | Zaaktype | 
+
+![Visualisatie ZGW API's.png](https://github.com/NL-AMS-LOCGOV/solution-architecture/blob/main/Visualisatie%20ZGW%20API's.png)
