@@ -14,3 +14,5 @@ Het aanmaken van de Product Aanvraag in Overige Registraties zorgt er voor dat e
 1. Het al bestaande PDF document van het ingevulde formulier wordt gekoppeld aan de Zaak
 1. Het BSN of KVK uit de Product Aanvraag wordt gebruikt om een Rol van het type Aanvrager te koppelen aan de Zaak. Het BSN of Vestigingsnummer wordt opgeslagen bij de Rol.
 1. Er wordt een CMMN Case gestart voor de zaak. De gestarte CMMN Case wordt afgeleid van het zaaktype en kan worden geconfigureerd in het Zaakafhandel Component middels zaak behandel parameters.
+
+# Identity
