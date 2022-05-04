@@ -16,3 +16,5 @@ Het aanmaken van de Product Aanvraag in Overige Registraties zorgt er voor dat e
 1. Er wordt een CMMN Case gestart voor de zaak. De gestarte CMMN Case wordt afgeleid van het zaaktype en kan worden geconfigureerd in het Zaakafhandel Component middels zaak behandel parameters.
 
 # Identity
+
+![Identity](https://github.com/NL-AMS-LOCGOV/solution-architecture/blob/main/Identity.jpg)
