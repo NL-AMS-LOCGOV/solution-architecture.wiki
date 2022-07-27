@@ -1,4 +1,5 @@
-![Melding Klein Evenement](https://github.com/NL-AMS-LOCGOV/solution-architecture/blob/main/Melding%20Klein%20Evenement.jpg)
+![Melding Klein Evenement](https://user-images.githubusercontent.com/3702729/181199329-df65d284-84fc-487e-b126-d32e761adaba.jpg)
+
 
 Voorafgaande aan het invullen van het start formulier logt de inwoner aan via DigiD. Na het invullen van het formulier in Open Formulieren gebeurt het volgende:
 
@@ -15,6 +16,7 @@ Het aanmaken van de Product Aanvraag in Overige Registraties zorgt er voor dat e
 1. Het BSN of KVK uit de Product Aanvraag wordt gebruikt om een Rol van het type Aanvrager te koppelen aan de Zaak. Het BSN of Vestigingsnummer wordt opgeslagen bij de Rol.
 1. Er wordt een CMMN Case gestart voor de zaak. De gestarte CMMN Case wordt afgeleid van het zaaktype en kan worden geconfigureerd in het Zaakafhandel Component middels zaak behandel parameters.
 
-# Identity
+# Identity en Policy
 
-![Identity](https://github.com/NL-AMS-LOCGOV/solution-architecture/blob/main/Identity.jpg)
+![Identity en Policy](https://user-images.githubusercontent.com/3702729/181199480-049a5fcc-5507-4299-9269-136d6659477f.jpg)
+
