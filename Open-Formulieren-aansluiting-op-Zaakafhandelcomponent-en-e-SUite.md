@@ -1,4 +1,4 @@
-# Open Formulieren aangesloten op Zaakafhandelcomponent
+## Open Formulieren aangesloten op Zaakafhandelcomponent
 
 
-# Open Formulieren aangesloten op e-Suite
+## Open Formulieren aangesloten op e-Suite
