@@ -26,4 +26,5 @@ Het aanmaken van de Product Aanvraag in Overige Registraties zorgt er voor dat e
 
 # Open Formulieren aangesloten op e-Suite
 
-![Uploading Open Formulieren gekoppeld aan e-Suite.png…]()
+![Open Formulieren gekoppeld aan e-Suite](https://user-images.githubusercontent.com/3702729/189580171-1a1b3ce1-b5f9-49ad-8725-4566d6088712.png)
+
