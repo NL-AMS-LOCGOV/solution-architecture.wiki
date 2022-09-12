@@ -20,3 +20,5 @@ Het aanmaken van de Product Aanvraag in Overige Registraties zorgt er voor dat e
 
 ![Identity en Policy](https://user-images.githubusercontent.com/3702729/181199480-049a5fcc-5507-4299-9269-136d6659477f.jpg)
 
+# Open Formulieren aangesloten op Zaakafhandelcomponent
+# Open Formulieren aangesloten op e-Suite
