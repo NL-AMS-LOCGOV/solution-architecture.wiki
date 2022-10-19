@@ -1,4 +1,4 @@
-![Melding Klein Evenement](https://user-images.githubusercontent.com/3702729/196648957-cdca54a6-4797-4ffd-b1fa-9ceb4c9a1ade.jpg)
+![Architectuur Logisch](https://user-images.githubusercontent.com/3702729/196654118-342fab9b-f88e-48c2-b79a-0911d8f79b5b.jpg)
 
 Voorafgaande aan het invullen van het start formulier logt de inwoner aan via DigiD. Na het invullen van het formulier in Open Formulieren gebeurt het volgende:
 
