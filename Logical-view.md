@@ -1,4 +1,4 @@
-![Architectuur Logisch](https://user-images.githubusercontent.com/3702729/196654118-342fab9b-f88e-48c2-b79a-0911d8f79b5b.jpg)
+![Architectuur Logisch](https://user-images.githubusercontent.com/3702729/209072433-90115f29-8ac7-4461-bde5-c3d60f786c91.jpg)
 
 Voorafgaande aan het invullen van het start formulier logt de inwoner aan via DigiD. Na het invullen van het formulier in Open Formulieren gebeurt het volgende:
 
